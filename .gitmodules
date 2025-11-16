@@ -1,0 +1,3 @@
+[submodule "projetos/bootcamp"]
+	path = projetos/bootcamp
+	url = https://github.com/Analuizaceub/Bootcamp.git
